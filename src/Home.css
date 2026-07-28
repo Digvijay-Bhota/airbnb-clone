@@ -1,0 +1,12 @@
+.home {
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.home__section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
